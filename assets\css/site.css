@@ -57,6 +57,11 @@ nav a:hover {
   opacity: 0.85;
 }
 
+/* =======================================================
+   LISTA DE ESPECIALIDADES (CARDS) - DO SLIDE / AULA
+   ======================================================= */
+
+/* O Contêiner (Pai - tag <ul>) */
 .lista-especialidades {
   display: flex;
   flex-wrap: wrap;
@@ -67,8 +72,9 @@ nav a:hover {
   margin: 0;
 }
 
+/* O Item (Filho - tags <li>) */
 .lista-especialidades li {
-  flex: 1 1 260px;
+  flex: 1 1 260px; /* Cresce e encolhe a partir de 260px */
   max-width: 320px;
   padding: 20px;
   background-color: #FFFFFF;
@@ -78,10 +84,15 @@ nav a:hover {
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
+/* Efeito ao passar o mouse por cima do card */
 .lista-especialidades li:hover {
   transform: translateY(-2px);
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
+
+/* =======================================================
+   OUTROS ELEMENTOS (Tabelas e Rodapé)
+   ======================================================= */
 
 /* Tabelas */
 table {
